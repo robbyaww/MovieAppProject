@@ -18,17 +18,25 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     ) {
         guard let windowScene = (scene as? UIWindowScene) else { return }
 
-        let root = UIViewController()
-        root.view.backgroundColor = .systemBackground
-        root.title = "Movie App"
-
-        let navigationController = UINavigationController(rootViewController: root)
+//        let root = UIViewController()
+//        root.view.backgroundColor = .systemBackground
+//        root.title = "Movie App"
+//
+//        let navigationController = UINavigationController(rootViewController: root)
+//        navigationController.navigationBar.prefersLargeTitles = true
+        
+        let dependencies = AppDependencies.live()
+        let navigationController = UINavigationController(
+            rootViewController: GenreListBuilder.build(dependencies: dependencies)
+        )
         navigationController.navigationBar.prefersLargeTitles = true
 
         let window = UIWindow(windowScene: windowScene)
         window.rootViewController = navigationController
         window.makeKeyAndVisible()
         self.window = window
+        
+
     }
 
     func sceneDidDisconnect(_ scene: UIScene) {
