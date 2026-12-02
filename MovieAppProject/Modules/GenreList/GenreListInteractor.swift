@@ -7,8 +7,6 @@
 
 import Foundation
 
-import Foundation
-
 final class GenreListInteractor: GenreListInteractorInput {
     private let repository: any MovieRepository
 

@@ -17,10 +17,8 @@ final class GenreListRouter: GenreListRouterInput {
     }
 
     func showMovies(for genre: Genre) {
-        let placeholder = UIViewController()
-        placeholder.view.backgroundColor = .systemBackground
-        placeholder.title = genre.name
-        viewController?.navigationController?.pushViewController(placeholder, animated: true)
+        let movieList = MovieListBuilder.build(genre: genre, dependencies: dependencies)
+        viewController?.navigationController?.pushViewController(movieList, animated: true)
     }
 }
 

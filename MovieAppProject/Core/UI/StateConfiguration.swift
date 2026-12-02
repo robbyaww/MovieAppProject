@@ -20,7 +20,6 @@ enum StateConfiguration {
         return configuration
     }
 
-    /// Pass `retry: nil` for errors that retrying can't fix (404, missing token).
     static func error(_ message: String, retry: (@MainActor () -> Void)?) -> UIContentUnavailableConfiguration {
         var configuration = UIContentUnavailableConfiguration.empty()
         configuration.image = UIImage(systemName: "exclamationmark.triangle")
