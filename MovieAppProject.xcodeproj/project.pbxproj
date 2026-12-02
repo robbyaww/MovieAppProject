@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9B46623A30BFD8C10083E5F8 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 9B46623930BFD8C10083E5F8 /* Alamofire */; };
+		9B46623F30BFD8ED0083E5F8 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 9B46623E30BFD8ED0083E5F8 /* Kingfisher */; };
+		9B46624230BFD9280083E5F8 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 9B46624130BFD9280083E5F8 /* SnapKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		9B46620830BFBB0B0083E5F8 /* MovieAppProject.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MovieAppProject.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9B46623030BFD6360083E5F8 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
@@ -39,6 +45,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9B46623F30BFD8ED0083E5F8 /* Kingfisher in Frameworks */,
+				9B46624230BFD9280083E5F8 /* SnapKit in Frameworks */,
+				9B46623A30BFD8C10083E5F8 /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -92,6 +101,9 @@
 			);
 			name = MovieAppProject;
 			packageProductDependencies = (
+				9B46623930BFD8C10083E5F8 /* Alamofire */,
+				9B46623E30BFD8ED0083E5F8 /* Kingfisher */,
+				9B46624130BFD9280083E5F8 /* SnapKit */,
 			);
 			productName = MovieAppProject;
 			productReference = 9B46620830BFBB0B0083E5F8 /* MovieAppProject.app */;
@@ -121,6 +133,11 @@
 			);
 			mainGroup = 9B4661FF30BFBB0B0083E5F8;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9B46623830BFD8C10083E5F8 /* XCRemoteSwiftPackageReference "Alamofire" */,
+				9B46623D30BFD8ED0083E5F8 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				9B46624030BFD9280083E5F8 /* XCRemoteSwiftPackageReference "SnapKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9B46620930BFBB0B0083E5F8 /* Products */;
 			projectDirPath = "";
@@ -367,6 +384,51 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9B46623830BFD8C10083E5F8 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.12.2;
+			};
+		};
+		9B46623D30BFD8ED0083E5F8 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.17.0;
+			};
+		};
+		9B46624030BFD9280083E5F8 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9B46623930BFD8C10083E5F8 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9B46623830BFD8C10083E5F8 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		9B46623E30BFD8ED0083E5F8 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9B46623D30BFD8ED0083E5F8 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		9B46624130BFD9280083E5F8 /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9B46624030BFD9280083E5F8 /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9B46620030BFBB0B0083E5F8 /* Project object */;
 }
