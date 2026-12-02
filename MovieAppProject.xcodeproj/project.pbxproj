@@ -8,6 +8,9 @@
 
 /* Begin PBXFileReference section */
 		9B46620830BFBB0B0083E5F8 /* MovieAppProject.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MovieAppProject.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9B46623030BFD6360083E5F8 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
+		9B46623130BFD6360083E5F8 /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
+		9B46623230BFD6360083E5F8 /* Secrets.example.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.example.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -45,6 +48,7 @@
 		9B4661FF30BFBB0B0083E5F8 = {
 			isa = PBXGroup;
 			children = (
+				9B46623330BFD6360083E5F8 /* Config */,
 				9B46620A30BFBB0B0083E5F8 /* MovieAppProject */,
 				9B46620930BFBB0B0083E5F8 /* Products */,
 			);
@@ -56,6 +60,16 @@
 				9B46620830BFBB0B0083E5F8 /* MovieAppProject.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		9B46623330BFD6360083E5F8 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				9B46623030BFD6360083E5F8 /* App.xcconfig */,
+				9B46623130BFD6360083E5F8 /* Secrets.xcconfig */,
+				9B46623230BFD6360083E5F8 /* Secrets.example.xcconfig */,
+			);
+			path = Config;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -140,6 +154,7 @@
 /* Begin XCBuildConfiguration section */
 		9B46621C30BFBB0D0083E5F8 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9B46623030BFD6360083E5F8 /* App.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -173,6 +188,7 @@
 		};
 		9B46621D30BFBB0D0083E5F8 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9B46623030BFD6360083E5F8 /* App.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -264,6 +280,7 @@
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 6.0;
 			};
@@ -322,6 +339,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 6.0;
 				VALIDATE_PRODUCT = YES;
 			};
