@@ -10,6 +10,7 @@
 		9B46623A30BFD8C10083E5F8 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 9B46623930BFD8C10083E5F8 /* Alamofire */; };
 		9B46623F30BFD8ED0083E5F8 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 9B46623E30BFD8ED0083E5F8 /* Kingfisher */; };
 		9B46624230BFD9280083E5F8 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 9B46624130BFD9280083E5F8 /* SnapKit */; };
+		9BD22B3D30C0EBCF0095DD4A /* YouTubePlayerKit in Frameworks */ = {isa = PBXBuildFile; productRef = 9BD22B3C30C0EBCF0095DD4A /* YouTubePlayerKit */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -47,6 +48,7 @@
 			files = (
 				9B46623F30BFD8ED0083E5F8 /* Kingfisher in Frameworks */,
 				9B46624230BFD9280083E5F8 /* SnapKit in Frameworks */,
+				9BD22B3D30C0EBCF0095DD4A /* YouTubePlayerKit in Frameworks */,
 				9B46623A30BFD8C10083E5F8 /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -104,6 +106,7 @@
 				9B46623930BFD8C10083E5F8 /* Alamofire */,
 				9B46623E30BFD8ED0083E5F8 /* Kingfisher */,
 				9B46624130BFD9280083E5F8 /* SnapKit */,
+				9BD22B3C30C0EBCF0095DD4A /* YouTubePlayerKit */,
 			);
 			productName = MovieAppProject;
 			productReference = 9B46620830BFBB0B0083E5F8 /* MovieAppProject.app */;
@@ -137,6 +140,7 @@
 				9B46623830BFD8C10083E5F8 /* XCRemoteSwiftPackageReference "Alamofire" */,
 				9B46623D30BFD8ED0083E5F8 /* XCRemoteSwiftPackageReference "Kingfisher" */,
 				9B46624030BFD9280083E5F8 /* XCRemoteSwiftPackageReference "SnapKit" */,
+				9BD22B3B30C0EBCF0095DD4A /* XCRemoteSwiftPackageReference "YouTubePlayerKit" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9B46620930BFBB0B0083E5F8 /* Products */;
@@ -410,6 +414,14 @@
 				minimumVersion = 6.0.0;
 			};
 		};
+		9BD22B3B30C0EBCF0095DD4A /* XCRemoteSwiftPackageReference "YouTubePlayerKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SvenTiigi/YouTubePlayerKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.5;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -427,6 +439,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 9B46624030BFD9280083E5F8 /* XCRemoteSwiftPackageReference "SnapKit" */;
 			productName = SnapKit;
+		};
+		9BD22B3C30C0EBCF0095DD4A /* YouTubePlayerKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9BD22B3B30C0EBCF0095DD4A /* XCRemoteSwiftPackageReference "YouTubePlayerKit" */;
+			productName = YouTubePlayerKit;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

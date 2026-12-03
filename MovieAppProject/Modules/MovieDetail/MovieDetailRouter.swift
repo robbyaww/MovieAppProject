@@ -22,14 +22,6 @@ final class MovieDetailRouter: MovieDetailRouterInput {
     }
 
     func showTrailer(videoKey: String, title: String) {
-        pushPlaceholder(title: title)
-    }
-
-    private func pushPlaceholder(title: String) {
-        let placeholder = UIViewController()
-        placeholder.view.backgroundColor = .systemBackground
-        placeholder.title = title
-        placeholder.navigationItem.largeTitleDisplayMode = .never
-        viewController?.navigationController?.pushViewController(placeholder, animated: true)
+        viewController?.present(TrailerPlayerBuilder.build(videoKey: videoKey, title: title), animated: true)
     }
 }

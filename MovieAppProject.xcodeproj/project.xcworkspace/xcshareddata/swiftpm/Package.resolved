@@ -1,5 +1,5 @@
 {
-  "originHash" : "e7845f02d96b208788ffa715f29726f6f237e849890323108f62479f9368a2d0",
+  "originHash" : "5bd05c7dd5db1d84841949ed826f80672604eafb5ad0ad3f004f7cb5267860d2",
   "pins" : [
     {
       "identity" : "alamofire",
@@ -26,6 +26,15 @@
       "state" : {
         "revision" : "e27a338a03a5f388de759da63f9baf7988ed9e00",
         "version" : "6.0.0"
+      }
+    },
+    {
+      "identity" : "youtubeplayerkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SvenTiigi/YouTubePlayerKit",
+      "state" : {
+        "revision" : "1ae827573024ab13dd6adea33b25d3eef6ff667c",
+        "version" : "2.0.5"
       }
     }
   ],
