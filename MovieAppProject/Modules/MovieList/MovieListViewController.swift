@@ -82,23 +82,29 @@ final class MovieListViewController: UIViewController {
 
     private static func makeLayout() -> UICollectionViewLayout {
         let footerKind = ListFooterView.elementKind
+        let columns = 2
+        let interItemSpacing: CGFloat = 12
+        let sectionInsets = NSDirectionalEdgeInsets(top: 8, leading: 16, bottom: 16, trailing: 16)
+
         return UICollectionViewCompositionalLayout { _, environment in
-            let width = environment.container.effectiveContentSize.width
-            let columns = max(2, Int(width / 180))
+            let availableWidth = environment.container.effectiveContentSize.width
+                - sectionInsets.leading - sectionInsets.trailing
+                - interItemSpacing * CGFloat(columns - 1)
+            let itemWidth = floor(availableWidth / CGFloat(columns))
 
             let item = NSCollectionLayoutItem(
-                layoutSize: .init(widthDimension: .fractionalWidth(1), heightDimension: .estimated(320))
+                layoutSize: .init(widthDimension: .absolute(itemWidth), heightDimension: .estimated(320))
             )
             let group = NSCollectionLayoutGroup.horizontal(
                 layoutSize: .init(widthDimension: .fractionalWidth(1), heightDimension: .estimated(320)),
                 repeatingSubitem: item,
                 count: columns
             )
-            group.interItemSpacing = .fixed(12)
+            group.interItemSpacing = .fixed(interItemSpacing)
 
             let section = NSCollectionLayoutSection(group: group)
             section.interGroupSpacing = 16
-            section.contentInsets = .init(top: 8, leading: 16, bottom: 16, trailing: 16)
+            section.contentInsets = sectionInsets
             section.boundarySupplementaryItems = [
                 NSCollectionLayoutBoundarySupplementaryItem(
                     layoutSize: .init(widthDimension: .fractionalWidth(1), heightDimension: .absolute(72)),
