@@ -17,14 +17,7 @@ struct MovieCellViewModel: Hashable, Sendable {
 }
 
 struct MovieListViewState: Equatable {
-    enum Phase: Equatable {
-        case loading
-        case content
-        case empty(message: String)
-        case error(message: String, canRetry: Bool)
-    }
-
-    var phase: Phase
+    var phase: ListPhase
     var items: [MovieCellViewModel]
     var footer: FooterState
 

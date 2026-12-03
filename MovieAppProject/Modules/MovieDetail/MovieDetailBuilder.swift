@@ -11,7 +11,7 @@ import UIKit
 enum MovieDetailBuilder {
     static func build(movieID: Int, title: String, dependencies: AppDependencies) -> UIViewController {
         let interactor = MovieDetailInteractor(repository: dependencies.repository)
-        let router = MovieDetailRouter()
+        let router = MovieDetailRouter(dependencies: dependencies)
         let presenter = MovieDetailPresenter(
             movieID: movieID,
             interactor: interactor,

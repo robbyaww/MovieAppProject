@@ -102,7 +102,7 @@ final class MovieListPresenter {
 
         guard !items.isEmpty else {
             if let lastError {
-                let phase = MovieListViewState.Phase.error(
+                let phase = ListPhase.error(
                     message: lastError.userMessage, canRetry: lastError.isRetryable
                 )
                 return MovieListViewState(phase: phase, items: [], footer: .hidden)

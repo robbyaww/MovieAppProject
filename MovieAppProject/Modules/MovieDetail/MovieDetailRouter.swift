@@ -10,9 +10,15 @@ import UIKit
 @MainActor
 final class MovieDetailRouter: MovieDetailRouterInput {
     weak var viewController: UIViewController?
+    private let dependencies: AppDependencies
+
+    init(dependencies: AppDependencies) {
+        self.dependencies = dependencies
+    }
 
     func showReviews(movieID: Int, title: String) {
-        pushPlaceholder(title: String(localized: "Reviews"))
+        let reviews = ReviewListBuilder.build(movieID: movieID, movieTitle: title, dependencies: dependencies)
+        viewController?.navigationController?.pushViewController(reviews, animated: true)
     }
 
     func showTrailer(videoKey: String, title: String) {
