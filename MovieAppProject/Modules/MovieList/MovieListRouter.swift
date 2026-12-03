@@ -10,12 +10,14 @@ import UIKit
 @MainActor
 final class MovieListRouter: MovieListRouterInput {
     weak var viewController: UIViewController?
+    private let dependencies: AppDependencies
+
+    init(dependencies: AppDependencies) {
+        self.dependencies = dependencies
+    }
 
     func showMovieDetail(movieID: Int, title: String) {
-        let placeholder = UIViewController()
-        placeholder.view.backgroundColor = .systemBackground
-        placeholder.title = title
-        placeholder.navigationItem.largeTitleDisplayMode = .never
-        viewController?.navigationController?.pushViewController(placeholder, animated: true)
+        let detail = MovieDetailBuilder.build(movieID: movieID, title: title, dependencies: dependencies)
+        viewController?.navigationController?.pushViewController(detail, animated: true)
     }
 }
